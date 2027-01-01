@@ -1,0 +1,8 @@
+config.js
+*.backup
+# Local data, never committed.
+supabase/seed/
+.DS_Store
+# Downloaded source files for tools/build_foods.py (public data, re-downloaded on demand).
+tools/.cache/
+.claude/
